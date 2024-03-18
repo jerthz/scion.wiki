@@ -62,6 +62,9 @@ And that's it, the app is running until the window is closed. To go further, ple
   - Texture
   - Color 
   - Tileset 
+- Inputs
+- Signals & Events
+- Timers 
 - Animations 
   - Transformation
   - Sprite animation
@@ -96,5 +99,8 @@ To represents those objects, scion gives a list of objects that can be used :
 ### Audio 
 ### Material 
 ### Animations 
+### Inputs
+### Signals & Events
+### Timers 
 ### Collision detection 
 ### Tiled integration 
