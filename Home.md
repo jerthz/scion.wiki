@@ -5,11 +5,9 @@ Scion uses ECS under the hood to handle each behaviours and features that you ca
 
 This lib is not an oerly optimized game making lib, it's a modest lib that exposes a little engine to make quick games. 
 
-## Example 
+## Scion in action 
 
 You can find examples of scion's usage in the example directory of the repository. Although, if you want to see it in action, here is a quick pic: 
-
-### Scion in action 
 
 To create a scion app, create a main.
 
@@ -48,6 +46,7 @@ fn main() {
 ```
 
 And that's it !
+
 
 ## Features
 
