@@ -5,7 +5,7 @@ Scion uses ECS under the hood to handle each behaviours and features that you ca
 
 This lib is not an oerly optimized game making lib, it's a modest lib that exposes a little engine to make quick games. 
 
-## Scion in action 
+## A first main function
 
 You can find examples of scion's usage in the example directory of the repository. Although, if you want to see it in action, here is a quick pic: 
 
@@ -48,7 +48,7 @@ fn main() {
 And that's it, the app is running until the window is closed. To go further, please take a look on "Get started" page
 
 
-## Features
+## Features list
 
 - Basic objects
 - Basic UI
@@ -89,3 +89,12 @@ To represents those objects, scion gives a list of objects that can be used :
 * **Line** :
 * **Sprite** : 
 * **Tilemap** :
+
+### Basic UI
+
+### Scene & Scene controller
+### Audio 
+### Material 
+### Animations 
+### Collision detection 
+### Tiled integration 
