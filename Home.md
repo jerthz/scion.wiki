@@ -1,1 +1,1 @@
-Welcome to the scion wiki!
+# Welcome to Scion, the 2D game making lib made in rust
