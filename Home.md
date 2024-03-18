@@ -50,6 +50,7 @@ And that's it, the app is running until the window is closed. To go further, ple
 
 ## Features list
 
+- Entity component system
 - Basic objects
 - Basic UI
   - Images
@@ -79,6 +80,13 @@ And that's it, the app is running until the window is closed. To go further, ple
   - Custom tiled tileset exporter
   - Custom tiled tilemap exporter
 
+### Entity components system
+
+```rust
+let entity_id = data.push((1, true, 9.0));
+```
+
+### Resources
 
 ### Basic objects
 
