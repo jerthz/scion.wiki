@@ -5,6 +5,50 @@ Scion uses ECS under the hood to handle each behaviours and features that you ca
 
 This lib is not an oerly optimized game making lib, it's a modest lib that exposes a little engine to make quick games. 
 
+## Example 
+
+You can find examples of scion's usage in the example directory of the repository. Although, if you want to see it in action, here is a quick pic: 
+
+### Scion in action 
+
+To create a scion app, create a main.
+
+```rust
+fn main() {
+    Scion::app_with_config_path(&path_to_config())
+        .run();
+}
+```
+
+Then create a scene : 
+
+```rust
+#[derive(Default)]
+pub struct MyScene;
+
+impl Scene for MyScene {
+    fn on_start(&mut self, data: &mut GameData) { 
+        data.add_default_camera(); // Adds a camera, mandatory to be able to render something.
+    }
+
+    fn on_update(&mut self, data: &mut GameData) {
+        // do things ... 
+    }
+}
+```
+
+And add the scene as the main scene of the game : 
+
+```rust
+fn main() {
+    Scion::app_with_config_path(&path_to_config())
+        .with_scene::<MyScene>()
+        .run();
+}
+```
+
+And that's it !
+
 ## Features
 
 - Basic objects
