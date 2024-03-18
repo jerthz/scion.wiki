@@ -45,20 +45,16 @@ fn main() {
 }
 ```
 
-And that's it !
+And that's it, the app is running until the window is closed. To go further, please take a look on "Get started" page
 
 
 ## Features
 
 - Basic objects
-  - Square, Rectangle, Triangle, Line-Polygon, Lines
-  - Sprite
-  - Tilemap (only orthogonal currently)
-  - Bitmap and truetype fonts
 - Basic UI
   - Images
   - Buttons
-  - Text
+  - Text (Bitmap and truetype fonts)
   - Input Text
 - Scene & Scene controller
 - Audio 
@@ -83,4 +79,13 @@ And that's it !
 
 ### Basic objects
 
-Each displayed object in a game is represented by an object type
+Each displayed object in a game is represented by an object type. For example, a background may be a rectangle with a color or a texture applied to it, a character may be a sprite, that can be animated by using different sprite id on a tileset material, and a game level may be a tilemap composed of n by m sprites. 
+
+To represents those objects, scion gives a list of objects that can be used : 
+* **Square** : 
+* **Rectangle** :
+* **Triangle** :
+* **Line-Polygon** :
+* **Line** :
+* **Sprite** : 
+* **Tilemap** :
