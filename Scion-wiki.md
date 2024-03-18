@@ -1,6 +1,0 @@
-# Welcome
-
-# Features 
-
-# Get started
-
